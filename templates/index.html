@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Taller Flask - Inicio</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/estilos.css') }}">
+    <style>
+        /* Ajuste extra para que los botones del menú no se peguen */
+        .btn-menu {
+            margin: 15px 0px;
+            display: inline-block;
+            width: 80%;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Taller Flask</h1>
+        <p>Seleccione un ejercicio para comenzar:</p>
+        
+        <a href="/ejercicio1" class="btn btn-menu">Ejercicio 1: Notas</a>
+        <br>
+        <a href="/ejercicio2" class="btn btn-menu">Ejercicio 2: Nombres</a>
+    </div>
+</body>
+</html>
